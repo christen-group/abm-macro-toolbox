@@ -1,0 +1,5 @@
+macro-main/
+cache/
+.ipynb_checkpoints/
+__pycache__/
+*.h5
