@@ -21,7 +21,7 @@ A macroeconomic agent-based model starts from a synthetic copy of an economy: ho
 
 ## Reading the result
 
-With the sample data, production falls and unemployment rises steadily over the run. This comes from the synthetic sample data and default settings, not from a forecast: calibrating the model to real data is a research task of its own.
+With the sample data, production falls and unemployment rises steadily over the run. This is not a forecast. A large part of the rise in unemployment probably comes from a known issue in how the model computes government spending ([issue 135](https://github.com/INET-Complexity/macro-main/issues/135)); the synthetic sample data and the default settings play a role too: calibrating the model to real data is a research task of its own.
 
 ## Try it
 

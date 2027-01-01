@@ -56,7 +56,12 @@ The notebooks share a few helper functions in [toolbox.py](toolbox.py): `load_da
 
 ## The model
 
-The macromodel is developed at the Institute for New Economic Thinking (INET) at the Oxford Martin School, University of Oxford, and is licensed under Apache 2.0 (see its repository). Its documentation: [macrodocs.macrocosm.group](https://macrodocs.macrocosm.group). This toolbox contains no code of the model; `scripts/setup.sh` downloads it.
+The macromodel is developed at the Institute for New Economic Thinking (INET) at the Oxford Martin School, University of Oxford, and is licensed under Apache 2.0 (see its repository). Its documentation is published by INET and Macrocosm and also covers the packages for data and calibration: [macrodocs.macrocosm.group](https://macrodocs.macrocosm.group). This toolbox contains no code of the model; `scripts/setup.sh` downloads it.
+
+Two known issues of the model version used here, both reported to INET, matter when you read the results:
+
+- **Government spending** ([issue 135](https://github.com/INET-Complexity/macro-main/issues/135)): prices are counted again in every step. This probably causes a large part of the rise in unemployment that you see in the notebooks. Do not interpret the rise as an economic result.
+- **Housing market** ([issue 134](https://github.com/INET-Complexity/macro-main/issues/134)): there are almost no house sales and no new mortgages.
 
 ## See also
 
